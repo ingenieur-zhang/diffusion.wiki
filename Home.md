@@ -1,5 +1,7 @@
 Welcome to the diffusion wiki!
 1. Background of the mission:  
+   how to use guided diffusion: first divide the input data into several parts according to their location, and then proceeed diffusion method using every 2 ajacent parts, one part can serve as the guidance in diffusion. The outputs will have overlap, the result's quality can be evaluated by the similarity between the overlaps.
+
 
 2. Papers:
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
