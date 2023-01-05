@@ -1,11 +1,16 @@
 Welcome to the diffusion wiki!
-1. **Background of the mission**:  
-   **how to use guided diffusion**: 
+1. 
+**Background of the mission**:  
+   
+
+**how to use guided diffusion**: 
 reverse diffusion process gradually converts random noise into plausible curves between input values (use input value as condition). Now the problem is how to divid the parts: one intuitive thought is to divid the whole input image into several squares, and do one diffusion within those squares, and another until we get one final image. After each diffusion step we check the border between each sqaure and make it smooth. 
 Another thought is, we select one starting point, and every other points are ending points. If we generate curve between two points, all the other points will be used as guidance with different weights. 
-  **how to evaluate:**
+  
+**how to evaluate:**
  
-  **how to train:** One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348362/csdi-conditional-score-based-diffusion-models-for-probabilistic-time-s
+  
+**how to train:** One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348362/csdi-conditional-score-based-diffusion-models-for-probabilistic-time-s
 <img width="749" alt="csdi_train" src="https://user-images.githubusercontent.com/44316095/210675167-7f91a745-f076-45ef-8096-ba05207903b5.png">
 eries-imputation-Paper.pdf) gives a self-supervised leaning procedure. <img width="749" alt="csdi_train" src="https://user-images.githubusercontent.com/44316095/210675167-7f91a745-f076-45ef-8096-ba05207903b5.png">
 eries-imputation-Paper.pdf)
