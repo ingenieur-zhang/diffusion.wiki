@@ -8,12 +8,14 @@ Welcome to the diffusion wiki!
 reverse diffusion process gradually converts random noise into plausible curves between input values (use input value as condition). Now the problem is how to divid the parts: one intuitive thought is to divid the whole input image into several squares, and do one diffusion within those squares, and another until we get one final image. After each diffusion step we check the border between each sqaure and make it smooth. 
 Another thought is, we select one starting point, and every other points are ending points. If we generate curve between two points, all the other points will be used as guidance with different weights. 
   
-**how to overcome discrete**
+
+**how to recognize features**
 
 **how to evaluate:**
  
   
-**how to train:** One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10340371/csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf) gives a self-supervised leaning procedure. 
+**how to train:** 
+One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10340371/csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf) gives a self-supervised leaning procedure. 
 <img width="749" alt="csdi_train" src="https://user-images.githubusercontent.com/44316095/210675167-7f91a745-f076-45ef-8096-ba05207903b5.png">
 
  
@@ -21,9 +23,9 @@ Another thought is, we select one starting point, and every other points are end
 ## 2. Papers:
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
 
-classifier free guidance: 
+classifier free guidance: Classifier-free guidance has two appealing properties. First, it allows a single model to leverage its own knowledge during guidance, rather than relying on the knowledge of a separate (and sometimes smaller) classification model. Second, it simplifies guidance when conditioning on information that is difficult to predict with a classifier (such as text)
 
-with classifier:
+with classifier: i think in our mission it make sense to use a classifier, the label of class could be direction of the curve. 
 
 
 
@@ -43,8 +45,14 @@ similiar to our mission, sample gaussian noise in the process of reverse diffusi
 
 
 
+[NeurIPS-2021-structured-denoising-diffusion-models-in-discrete-state-spaces-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10352488/NeurIPS-2021-structured-denoising-diffusion-models-in-discrete-state-spaces-Paper.pdf)
+D3PM accommodates discrete data in diffusion models by constructing the forward noising process with absorbing state kernels or discretized Gaussian kernels
+
+
+
+
 [Gu_Vector_Quantized_Diffusion_Model_for_Text-to-Image_Synthesis_CVPR_2022_paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348464/Gu_Vector_Quantized_Diffusion_Model_for_Text-to-Image_Synthesis_CVPR_2022_paper.pdf)
-This paper is about how to 
+
 
 
 
