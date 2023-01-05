@@ -21,7 +21,7 @@ One problem is we don't know the ground truth missing value in practise. in [csd
 
  
 
-## 2. Papers:
+## 2. Papers
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
 
 classifier free guidance: Classifier-free guidance has two appealing properties. First, it allows a single model to leverage its own knowledge during guidance, rather than relying on the knowledge of a separate (and sometimes smaller) classification model. Second, it simplifies guidance when conditioning on information that is difficult to predict with a classifier (such as text)
