@@ -10,10 +10,9 @@ Another thought is, we select one starting point, and every other points are end
 **how to evaluate:**
  
   
-**how to train:** One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348362/csdi-conditional-score-based-diffusion-models-for-probabilistic-time-s
+**how to train:** One problem is we don't know the ground truth missing value in practise. in [csdi-conditional-score-based-diffusion-models-for-probabilistic-time-series-imputation-Paper.pdf]
 <img width="749" alt="csdi_train" src="https://user-images.githubusercontent.com/44316095/210675167-7f91a745-f076-45ef-8096-ba05207903b5.png">
-eries-imputation-Paper.pdf) gives a self-supervised leaning procedure. <img width="749" alt="csdi_train" src="https://user-images.githubusercontent.com/44316095/210675167-7f91a745-f076-45ef-8096-ba05207903b5.png">
-eries-imputation-Paper.pdf)
+eries-imputation-Paper.pdf) gives a self-supervised leaning procedure. 
 
 2. Papers:
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
