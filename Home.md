@@ -8,6 +8,8 @@ Welcome to the diffusion wiki!
 reverse diffusion process gradually converts random noise into plausible curves between input values (use input value as condition). Now the problem is how to divid the parts: one intuitive thought is to divid the whole input image into several squares, and do one diffusion within those squares, and another until we get one final image. After each diffusion step we check the border between each sqaure and make it smooth. 
 Another thought is, we select one starting point, and every other points are ending points. If we generate curve between two points, all the other points will be used as guidance with different weights. 
   
+**how to overcome discrete**
+
 **how to evaluate:**
  
   
@@ -38,6 +40,11 @@ use  Directional CLIP similarity (Sdir), segmentation-consistency (SC), and face
 similiar to our mission, sample gaussian noise in the process of reverse diffusion to "fill the holes" in time serial signal. we can change that to space signal.
 
 <img width="656" alt="csdi" src="https://user-images.githubusercontent.com/44316095/210668166-f2b2d7c2-e654-49c9-9ea6-afb22a3bb0d6.png">
+
+
+
+[Gu_Vector_Quantized_Diffusion_Model_for_Text-to-Image_Synthesis_CVPR_2022_paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348464/Gu_Vector_Quantized_Diffusion_Model_for_Text-to-Image_Synthesis_CVPR_2022_paper.pdf)
+This paper is about how to 
 
 
 
