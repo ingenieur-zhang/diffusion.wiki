@@ -19,7 +19,8 @@ Another thought is, we select one starting point, and every other points are end
 ## 2. Papers:
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
 
-classifier free guidance:
+classifier free guidance: 
+
 with classifier:
 
 
@@ -27,6 +28,7 @@ with classifier:
 [Kim_DiffusionCLIP_Text-Guided_Diffusion_Models_for_Robust_Image_Manipulation_CVPR_2022_paper.pdf](https://github.com/ingenieur-zhang/diffusion/files/10340365/Kim_DiffusionCLIP_Text-Guided_Diffusion_Models_for_Robust_Image_Manipulation_CVPR_2022_paper.pdf)
 
 use clip to replace log gradient ▽log p(y|x) with f(x).g(x)
+
 use  Directional CLIP similarity (Sdir), segmentation-consistency (SC), and face identity similarity (ID) as evaluation metrics
 
 
