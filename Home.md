@@ -3,13 +3,14 @@ Welcome to the diffusion wiki!
 ## 1. our mission
 **Background of the mission**:  
    
+**how to recognize features:**
+use a feature extractor, if we let the features go through diffusion, could this be more effective than raw image?
 
 **how to use guided diffusion**: 
 reverse diffusion process gradually converts random noise into plausible curves between input values (use input value as condition). Now the problem is how to divid the parts: one intuitive thought is to divid the whole input image into several squares, and do one diffusion within those squares, and another until we get one final image. After each diffusion step we check the border between each sqaure and make it smooth. 
 Another thought is, we select one starting point, and every other points are ending points. If we generate curve between two points, all the other points will be used as guidance with different weights. 
   
 
-**how to recognize features**
 
 **how to evaluate:**
  
