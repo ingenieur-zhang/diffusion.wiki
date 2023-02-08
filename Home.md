@@ -64,3 +64,10 @@ D3PM accommodates discrete data in diffusion models by constructing the forward 
 
 [diffusion models_ a comprehensive survey of methods and applications.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348420/diffusion.models_.a.comprehensive.survey.of.methods.and.applications.pdf)
 
+## 3.conditional guided
+
+[https://github.com/openai/guided-diffusion](https://github.com/openai/guided-diffusion)
+this is a repo of sampling with classifier guidance.
+
+
+
