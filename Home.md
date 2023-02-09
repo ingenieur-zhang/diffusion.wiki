@@ -7,7 +7,8 @@ Welcome to the diffusion wiki!
 use a feature extractor, if we let the features go through diffusion, could this be more effective than raw image?
 
 **how to use conditional guidance**: 
-use classifier free guidance like in GLIDE, how to design a text encoder for sensor's data? GlIDE uses an encoding transformer: 
+use classifier free guidance like in GLIDE, how to design a text encoder for sensor's data? GlIDE uses an encoding transformer.
+we can use both words and image as input, only generate the interested parts in the image 
   
 
 
