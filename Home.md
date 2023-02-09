@@ -42,6 +42,10 @@ with text guidance:
 classifier free guidance has better result in GLIDE, see the code.
 
 
+<img width="422" alt="198db092fbe6c75668c9dc441fb7421" src="https://user-images.githubusercontent.com/44316095/217849671-f8b13938-63c8-4e3e-8704-5ad47e15a3f1.png">
+<img width="423" alt="7a26c0819ac24859ae26ab4c38465bb" src="https://user-images.githubusercontent.com/44316095/217849666-9584aca1-7b14-4f79-bdc7-8bcf847a3dc1.png">
+
+
 
 
 ## 3. Papers
