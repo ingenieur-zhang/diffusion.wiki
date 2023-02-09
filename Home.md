@@ -6,9 +6,8 @@ Welcome to the diffusion wiki!
 **how to recognize features:**
 use a feature extractor, if we let the features go through diffusion, could this be more effective than raw image?
 
-**how to use guided diffusion**: 
-reverse diffusion process gradually converts random noise into plausible curves between input values (use input value as condition). Now the problem is how to divid the parts: one intuitive thought is to divid the whole input image into several squares, and do one diffusion within those squares, and another until we get one final image. After each diffusion step we check the border between each sqaure and make it smooth. 
-Another thought is, we select one starting point, and every other points are ending points. If we generate curve between two points, all the other points will be used as guidance with different weights. 
+**how to use conditional guidance**: 
+use classifier free guidance like in GLIDE, how to design a text encoder for sensor's data? GlIDE uses an encoding transformer: 
   
 
 
@@ -21,7 +20,26 @@ One problem is we don't know the ground truth missing value in practise. in [csd
 
  
 
-## 2. Papers
+## 2.conditional guidance
+
+[https://github.com/openai/guided-diffusion](https://github.com/openai/guided-diffusion)
+this is a repo of sampling with classifier guidance.
+
+condition function: 
+<img width="494" alt="conditionfunction" src="https://user-images.githubusercontent.com/44316095/217701398-d84b25cc-c6eb-402e-8ed2-61e1cb1e3654.png">
+: 
+
+<img width="548" alt="conditionalgo" src="https://user-images.githubusercontent.com/44316095/217701759-b0ea751a-8afd-4a7d-9ec2-b041c41abd9c.png">
+
+
+with text guidance:
+
+classifier free guidance has better result in GLIDE.
+
+
+
+
+## 3. Papers
 [CLASSIFIER-FREE DIFFUSION GUIDANCE.pdf](https://github.com/ingenieur-zhang/diffusion/files/10339528/CLASSIFIER-FREE.DIFFUSION.GUIDANCE.pdf)
 
 classifier free guidance: Classifier-free guidance has two appealing properties. First, it allows a single model to leverage its own knowledge during guidance, rather than relying on the knowledge of a separate (and sometimes smaller) classification model. Second, it simplifies guidance when conditioning on information that is difficult to predict with a classifier (such as text)
@@ -63,11 +81,6 @@ D3PM accommodates discrete data in diffusion models by constructing the forward 
 
 
 [diffusion models_ a comprehensive survey of methods and applications.pdf](https://github.com/ingenieur-zhang/diffusion/files/10348420/diffusion.models_.a.comprehensive.survey.of.methods.and.applications.pdf)
-
-## 3.conditional guided
-
-[https://github.com/openai/guided-diffusion](https://github.com/openai/guided-diffusion)
-this is a repo of sampling with classifier guidance.
 
 
 
