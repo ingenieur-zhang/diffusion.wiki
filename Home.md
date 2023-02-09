@@ -26,8 +26,12 @@ One problem is we don't know the ground truth missing value in practise. in [csd
 this is a repo of sampling with classifier guidance.
 
 condition function: 
+
+
 <img width="494" alt="conditionfunction" src="https://user-images.githubusercontent.com/44316095/217701398-d84b25cc-c6eb-402e-8ed2-61e1cb1e3654.png">
 : 
+
+
 
 <img width="548" alt="conditionalgo" src="https://user-images.githubusercontent.com/44316095/217701759-b0ea751a-8afd-4a7d-9ec2-b041c41abd9c.png">
 
