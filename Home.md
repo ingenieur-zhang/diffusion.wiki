@@ -39,7 +39,7 @@ condition function:
 
 with text guidance:
 
-classifier free guidance has better result in GLIDE.
+classifier free guidance has better result in GLIDE, see the code.
 
 
 
